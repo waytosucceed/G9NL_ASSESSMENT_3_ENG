@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topics</title>
+  <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      overflow-x: hidden; /* Prevent horizontal scroll */
+    }
+
+    /* Timer styles */
+    .timer-container {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background-color: #fff;
+      border: 2px solid #004080;
+      border-radius: 10px;
+      padding: 10px 15px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      z-index: 1000;
+      font-family: 'Comic Neue', cursive;
+    }
+
+    .timer-display {
+      font-size: 20px;
+      font-weight: bold;
+      color: #004080;
+      margin: 0;
+    }
+
+    .timer-label {
+      font-size: 12px;
+      color: #666;
+      margin: 0;
+      text-align: center;
+    }
+
+    .timer-warning {
+      color: #ff6b35 !important;
+      animation: pulse 1s infinite;
+    }
+
+    .timer-danger {
+      color: #e74c3c !important;
+      animation: pulse 0.5s infinite;
+    }
+
+    @keyframes pulse {
+      0% { opacity: 1; }
+      50% { opacity: 0.5; }
+      100% { opacity: 1; }
+    }
+
+    .moving-div {
+      position: absolute;
+      bottom: 0;
+      animation: move-left-right 10s linear infinite;
+    }
+
+    .grass {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: -1;
+    }
+
+    .grass img {
+      width: 100%;
+    }
+
+    @keyframes move-left-right {
+      0% {
+        left: -90px;
+      }
+      100% {
+        left: calc(100%);
+      }
+    }
+
+    body {
+      background-color: #CEE5D0;
+      font-family: Arial, sans-serif;
+    }
+
+    .header-image {
+      /* height: 60px; */
+    }
+
+    .container {
+      margin-top: 30px;
+      width: 90%;
+    }
+
+    h1 {
+      margin-bottom: 30px;
+      color: #004080;
+    }
+
+    #buttonContainer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn-large {
+      font-size: 18px;
+      padding: 10px 20px;
+      margin: 10px;
+      border-radius: 5px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .btn-large:hover {
+      background-color: #003366;
+      color: white;
+    }
+
+    .btn.disabled-btn {
+      background-color: #d3d3d3;
+      border-color: #d3d3d3;
+      color: #a9a9a9;
+      cursor: not-allowed;
+    }
+
+    .btn-view-results {
+      font-size: 18px;
+      padding: 15px 30px;
+      margin-top: 20px;
+      border-radius: 5px;
+      transition: background-color 0.3s, color 0.3s;
+      background-color: #5bc0de;
+      color: white;
+      border: none;
+    }
+
+    .btn-view-results:hover {
+      background-color: #31b0d5;
+    }
+
+    .btn-view-results:disabled {
+      background-color: #d3d3d3;
+      color: #a9a9a9;
+      cursor: not-allowed;
+    }
+  </style>
+  <script>
+    const uniqueKey = "G9_ASSESSMENT3";
+    const data = JSON.parse(localStorage.getItem(uniqueKey)) || {};
+    console.log(data, "dataindex");
+
+    // Timer variables
+    let timerInterval;
+    let totalTimeInSeconds = 50 * 60; // 50 minutes in seconds
+    let warningShown = false;
+
+    document.addEventListener('DOMContentLoaded', function () {
+      const startSound = new Audio('./assests/sounds/start.mp3');
+      startSound.play()
+        .then(() => console.log('Start sound played successfully'))
+        .catch(error => console.error('Error playing start sound:', error));
+
+      // Initialize timer
+      initializeTimer();
+
+      fetch('questions.json')
+        .then(response => response.json())
+        .then(data => {
+          populateButtons(data.topics);
+          updateViewResultsButton(data.topics);
+        })
+        .catch(error => console.error('Error loading the JSON file:', error));
+    });
+
+    function initializeTimer() {
+      // Check if timer was already started
+      const timerStartTime = localStorage.getItem('timerStartTime');
+      const currentTime = new Date().getTime();
+
+      if (timerStartTime) {
+        const elapsedSeconds = Math.floor((currentTime - parseInt(timerStartTime)) / 1000);
+        totalTimeInSeconds = Math.max(0, (50 * 60) - elapsedSeconds);
+      } else {
+        localStorage.setItem('timerStartTime', currentTime.toString());
+      }
+
+      updateTimerDisplay();
+      startTimer();
+    }
+
+    function startTimer() {
+      timerInterval = setInterval(() => {
+        totalTimeInSeconds--;
+        updateTimerDisplay();
+
+        // Show warning at 5 minutes
+        if (totalTimeInSeconds === 5 * 60 && !warningShown) {
+          showWarningModal(false);
+          warningShown = true;
+        }
+
+        // Time's up
+        if (totalTimeInSeconds <= 0) {
+          clearInterval(timerInterval);
+          showWarningModal(true);
+          // Clear timer from localStorage
+          localStorage.removeItem('timerStartTime');
+        }
+      }, 1000);
+    }
+
+    function updateTimerDisplay() {
+      const minutes = Math.floor(totalTimeInSeconds / 60);
+      const seconds = totalTimeInSeconds % 60;
+      const timeString = `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+      
+      const timerDisplay = document.getElementById('timerDisplay');
+      if (timerDisplay) {
+        timerDisplay.textContent = timeString;
+        
+        // Change color based on remaining time
+        timerDisplay.className = 'timer-display';
+        if (totalTimeInSeconds <= 5 * 60) { // Last 5 minutes
+          timerDisplay.classList.add('timer-danger');
+        } else if (totalTimeInSeconds <= 10 * 60) { // Last 10 minutes
+          timerDisplay.classList.add('timer-warning');
+        }
+      }
+    }
+
+    function showWarningModal(isTimeOver = false) {
+      const modalHtml = `
+        <div class="modal fade" id="warningModal" tabindex="-1" role="dialog">
+          <div class="modal-dialog" role="document">
+            <div class="modal-content">
+              <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">${isTimeOver ? "⏳ Time Over!" : "⚠️ Time Warning"}</h4>
+              </div>
+              <div class="modal-body">
+                <p>${isTimeOver ? "Time is up! Your session has ended." : "Only 5 minutes remaining!"}</p>
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-primary" data-dismiss="modal">OK</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      const modalContainer = document.createElement('div');
+      modalContainer.innerHTML = modalHtml;
+      document.body.appendChild(modalContainer);
+
+      $('#warningModal').modal('show');
+
+      $('#warningModal').on('hidden.bs.modal', function () {
+        $(this).remove();
+      });
+    }
+
+    function populateButtons(topics) {
+      const buttonContainer = document.getElementById('buttonContainer');
+      buttonContainer.innerHTML = '';
+
+      topics.forEach(topic => {
+        const button = document.createElement('button');
+        button.className = 'btn btn-primary btn-large';
+        button.innerText = topic.heading;
+        button.onclick = () => {
+          window.location.href = `questions.html?topic=${encodeURIComponent(topic.heading)}`;
+        };
+
+        const isCompleted =
+          localStorage.getItem(uniqueKey) &&
+          JSON.parse(localStorage.getItem(uniqueKey))[
+          topic.heading + "_completed"
+          ];
+
+        if (isCompleted) {
+          button.classList.add("disabled-btn");
+          button.disabled = true;
+        }
+
+        buttonContainer.appendChild(button);
+      });
+    }
+
+    function updateViewResultsButton(topics) {
+      const viewResultsButton = document.getElementById("viewResultsButton");
+      const allCompleted = topics.every(topic => {
+        const isCompleted = localStorage.getItem(uniqueKey) && JSON.parse(localStorage.getItem(uniqueKey))[topic.heading + '_completed'];
+        return isCompleted;
+      });
+
+      console.log("all", allCompleted);
+
+      if (allCompleted) {
+        viewResultsButton.disabled = false;
+      } else {
+        viewResultsButton.disabled = true;
+      }
+    }
+
+    function clearLocalStorage() {
+      console.log('Clearing local storage...');
+
+      fetch('questions.json')
+        .then(response => response.json())
+        .then(data => {
+          const topics = data.topics;
+
+          topics.forEach(topic => {
+            localStorage.removeItem(topic.heading + '_completed');
+            localStorage.removeItem(topic.heading + '_score');
+            localStorage.removeItem(topic.heading + '_totalQuestions');
+          });
+
+          localStorage.removeItem('topics');
+          localStorage.removeItem('timerStartTime');
+
+          console.log('Local storage cleared.');
+        })
+        .catch(error => console.error('Error clearing local storage:', error));
+    }
+  </script>
+</head>
+
+<body>
+  <!-- Timer Display -->
+  <div class="timer-container">
+    <p class="timer-label">Time Remaining</p>
+    <p id="timerDisplay" class="timer-display">50:00</p>
+  </div>
+
+  <header class="header">
+    <img src="./assests/logo/Logo.png" alt="Logo" class="logo">
+    <img src="./assests/logo/header.png" alt="Header" class="header-image">
+  </header>
+  
+  <main class="container">
+    <h1 class="text-center">Select a Topic</h1>
+    <div id="buttonContainer" class="text-center"></div>
+    <div class="text-center">
+      <button id="viewResultsButton" class="btn btn-view-results" disabled onclick="handleViewResultsClick(event)">
+        <a href="graph.html" style="color: white; text-decoration: none;">View Results</a>
+      </button>
+    
+      <div class="grass">
+        <img src="./assests/images/grass.png" alt="grass">
+      </div>
+      <div class="moving-div">
+        <img src="./assests/boy_fwd.gif" alt="Moving Boy" style="width: 200px;">
+      </div>
+    </div>
+  </main>
+</body>
+
+</html>

@@ -1,0 +1,381 @@
+{
+  "heading": "select a topic",
+  "topics": [
+    {
+      "heading": "Poetic Devices Part 1",
+      "questions": [
+  {
+    "questionNo": 1,
+    "button_text": "👉 Click here to read 👈",
+    "title": "Ozymandias by Percy Bysshe Shelley",
+    "story": "I met a traveller from an antique land,<br>Who said—“Two vast and trunkless legs of stone<br>Stand in the desert. . . . Near them, on the sand,<br>Half sunk a shattered visage lies, whose frown,<br>And wrinkled lip, and sneer of cold command,<br>Tell that its sculptor well those passions read<br>Which yet survive, stamped on these lifeless things,<br>The hand that mocked them, and the heart that fed;<br>And on the pedestal, these words appear:<br>My name is Ozymandias, King of Kings;<br>Look on my Works, ye Mighty, and despair!\"<br>Nothing beside remains. Round the decay<br>Of that colossal Wreck, boundless and bare<br>The lone and level sands stretch far away.",
+    "question": "Which line from the poem <b style='color:blue'><u>best illustrates imagery</u></b>?",
+    "options": [
+      { "text": "“My name is Ozymandias, King of Kings;”" },
+      { "text": "“Look on my Works, ye Mighty, and despair!”" },
+      { "text": "“Two vast and trunkless legs of stone / Stand in the desert”" },
+      { "text": "“The hand that mocked them, and the heart that fed;”" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "button_text": "👉 Click here to read 👈",
+    "title": "Ozymandias by Percy Bysshe Shelley",
+    "story": "I met a traveller from an antique land,<br>Who said—“Two vast and trunkless legs of stone<br>Stand in the desert. . . . Near them, on the sand,<br>Half sunk a shattered visage lies, whose frown,<br>And wrinkled lip, and sneer of cold command,<br>Tell that its sculptor well those passions read<br>Which yet survive, stamped on these lifeless things,<br>The hand that mocked them, and the heart that fed;<br>And on the pedestal, these words appear:<br>My name is Ozymandias, King of Kings;<br>Look on my Works, ye Mighty, and despair!\"<br>Nothing beside remains. Round the decay<br>Of that colossal Wreck, boundless and bare<br>The lone and level sands stretch far away.",
+    "question": "Which line from the poem contains <b style='color:blue'><u>personification</u></b>?",
+    "options": [
+      { "text": "“Half sunk, a shattered visage lies”" },
+      { "text": "“Tell that its sculptor well those passions read”" },
+      { "text": "“The hand that mocked them, and the heart that fed;”" },
+      { "text": "“The lone and level sands stretch far away.”" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "button_text": "👉 Click here to read 👈",
+    "title": "Ozymandias by Percy Bysshe Shelley",
+    "story": "I met a traveller from an antique land,<br>Who said—“Two vast and trunkless legs of stone<br>Stand in the desert. . . . Near them, on the sand,<br>Half sunk a shattered visage lies, whose frown,<br>And wrinkled lip, and sneer of cold command,<br>Tell that its sculptor well those passions read<br>Which yet survive, stamped on these lifeless things,<br>The hand that mocked them, and the heart that fed;<br>And on the pedestal, these words appear:<br>My name is Ozymandias, King of Kings;<br>Look on my Works, ye Mighty, and despair!\"<br>Nothing beside remains. Round the decay<br>Of that colossal Wreck, boundless and bare<br>The lone and level sands stretch far away.",
+    "question": "Which poetic device is most evident in the line:<br><b style='color:blue'> “Boundless and bare, the lone and level sands stretch far away”</b>",
+    "options": [
+      { "text": "Alliteration" },
+      { "text": "Assonance" },
+      { "text": "Symbolism" },
+      { "text": "Repetition" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "button_text": "👉 Click here to read 👈",
+    "title": "Ozymandias by Percy Bysshe Shelley",
+    "story": "I met a traveller from an antique land,<br>Who said—“Two vast and trunkless legs of stone<br>Stand in the desert. . . . Near them, on the sand,<br>Half sunk a shattered visage lies, whose frown,<br>And wrinkled lip, and sneer of cold command,<br>Tell that its sculptor well those passions read<br>Which yet survive, stamped on these lifeless things,<br>The hand that mocked them, and the heart that fed;<br>And on the pedestal, these words appear:<br>My name is Ozymandias, King of Kings;<br>Look on my Works, ye Mighty, and despair!\"<br>Nothing beside remains. Round the decay<br>Of that colossal Wreck, boundless and bare<br>The lone and level sands stretch far away.",
+    "question": "The “colossal Wreck” at the end of the poem is an example of which poetic device?",
+    "options": [
+      { "text": "Symbolism" },
+      { "text": "Enjambment" },
+      { "text": "Anaphora" },
+      { "text": "Sibilance" }
+    ],
+    "answer": 0
+  }
+]
+
+
+    },
+    {
+      "heading": "Poetic Devices - Part 2",
+      "questions": [
+  {
+    "questionNo": 5,
+    "button_text": "👉 Click here to read 👈",
+    "title": "Fire and Ice by Robert Frost",
+    "story": "Some say the world will end in fire,<br>Some say in ice.<br>From what I’ve tasted of desire<br>I hold with those who favor fire.<br>But if it had to perish twice,<br>I think I know enough of hate<br>To say that for destruction ice<br>Is also great<br>And would suffice.",
+    "question": "Which poetic device is used in the following lines:<br><b style='color:blue'> “Some say the world will end in fire<br> Some say in ice.”</b>",
+    "options": [
+      { "text": "Hyperbole" },
+      { "text": "Metaphor" },
+      { "text": "Consonance" },
+      { "text": "Apostrophe" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "button_text": "👉 Click here to read 👈",
+    "title": "Fire and Ice by Robert Frost",
+    "story": "Some say the world will end in fire,<br>Some say in ice.<br>From what I’ve tasted of desire<br>I hold with those who favor fire.<br>But if it had to perish twice,<br>I think I know enough of hate<br>To say that for destruction ice<br>Is also great<br>And would suffice.",
+    "question": "Which line contains an example of <b style='color:blue'><u>Consonance</u></b>?",
+    "options": [
+      { "text": "“From what I’ve tasted of desire”" },
+      { "text": "“But if it had to perish twice”" },
+      { "text": "“And would suffice.”" },
+      { "text": "“Some say the world will end in fire”" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "button_text": "👉 Click here to read 👈",
+    "title": "Fire and Ice by Robert Frost",
+    "story": "Some say the world will end in fire,<br>Some say in ice.<br>From what I’ve tasted of desire<br>I hold with those who favor fire.<br>But if it had to perish twice,<br>I think I know enough of hate<br>To say that for destruction ice<br>Is also great<br>And would suffice.",
+    "question": "Which line demonstrates <b style='color:blue'><u>Asyndeton</u></b>, the deliberate omission of conjunctions?",
+    "options": [
+      { "text": "“Some say the world will end in fire, / Some say in ice.”" },
+      { "text": "“I think I know enough of hate”" },
+      { "text": "“But if it had to perish twice”" },
+      { "text": "“From what I’ve tasted of desire”" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "button_text": "👉 Click here to read 👈",
+    "title": "Fire and Ice by Robert Frost",
+    "story": "Some say the world will end in fire,<br>Some say in ice.<br>From what I’ve tasted of desire<br>I hold with those who favor fire.<br>But if it had to perish twice,<br>I think I know enough of hate<br>To say that for destruction ice<br>Is also great<br>And would suffice.",
+    "question": "Which poetic device is most clearly evident in the line “<b style='color:blue'>But if it had to perish twice”</b>?",
+    "options": [
+      { "text": "Anastrophe" },
+      { "text": "Caesura" },
+      { "text": "Apostrophe" },
+      { "text": "Hyperbole" }
+    ],
+    "answer": 3
+  }
+]
+
+   
+    },
+    {
+      "heading": "Word Usage and Nuance",
+      "questions": [
+  {
+    "questionNo": 9,
+    "question": "Which of the following words conveys the strongest emotional intensity?",
+    "options": [
+      { "text": "Displeased" },
+      { "text": "Annoyed" },
+      { "text": "Outraged" },
+      { "text": "Irritated" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "If an author writes that a character “sauntered” through the park instead of saying they “hurried”, the word choice primarily changes the:",
+    "options": [
+      { "text": "Denotation, by describing a completely different physical action." },
+      { "text": "Nuance, by implying a relaxed, leisurely pace rather than urgency." },
+      { "text": "Syntax, by altering the grammatical structure of the sentence." },
+      { "text": "Tone, by making the sentence sound more formal and detached." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Which sentence best demonstrates how connotation affects meaning?",
+    "options": [
+      { "text": "The house was modest, not cramped, in size." },
+      { "text": "The house was painted last summer." },
+      { "text": "The house was three stories tall." },
+      { "text": "The house was located on a hill." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Which statement most accurately reflects how nuance evolves in language?",
+    "options": [
+      { "text": "Some words shift in tone or implication over time, becoming softer or harsher in connotation." },
+      { "text": "Nuance is fixed once a word enters the dictionary and cannot change with context." },
+      { "text": "A word’s nuance is determined solely by its grammatical function." },
+      { "text": "Changes in nuance always make words lose their original denotation." }
+    ],
+    "answer": 0
+  }
+]
+
+
+   
+    },
+    {
+      "heading": "Identifying Arguments in Text",
+      "questions": [
+  {
+    "questionNo": 13,
+    "button_text": "👉 Click here to read 👈",
+    "title": "An Excerpt From “Common Sense” by Thomas Paine",
+    "story": "Society is produced by our wants, and government by our wickedness; the former promotes our happiness positively by uniting our affections, the latter negatively by restraining our vices. The one encourages intercourse, the other creates distinctions. The first is a patron, the last a punisher.<br>Society in every state is a blessing, but government, even in its best state, is but a necessary evil; in its worst state, an intolerable one: for when we suffer, or are exposed to the same miseries by a government, which we might expect in a country without government, our calamity is heightened by reflecting that we furnish the means by which we suffer. Government, like dress, is the badge of lost innocence; the palaces of kings are built on the ruins of the bowers of paradise. For were the impulses of conscience clear, uniform, and irresistibly obeyed, man would need no other lawgiver; but that not being the case, he finds it necessary to surrender up a part of his property to furnish means for the protection of the rest; and this he is induced to do by the same prudence which in every other case advises him, out of two evils to choose the least.<br>Wherefore, security being the true design and end of government, it unanswerably follows that whatever form thereof appears most likely to ensure it to us, with the least expense and greatest benefit, is preferable to all others.",
+    "question": "What is the central argument Thomas Paine makes in this passage?",
+    "options": [
+      { "text": "Government is entirely unnecessary and should be abolished." },
+      { "text": "Society is harmful because it encourages human wickedness." },
+      { "text": "Government is a necessary evil created to restrain human vices." },
+      { "text": "People should surrender all their rights to the government for protection." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "button_text": "👉 Click here to read 👈",
+    "title": "An Excerpt From “Common Sense” by Thomas Paine",
+    "story": "Society is produced by our wants, and government by our wickedness; the former promotes our happiness positively by uniting our affections, the latter negatively by restraining our vices. The one encourages intercourse, the other creates distinctions. The first is a patron, the last a punisher.<br>Society in every state is a blessing, but government, even in its best state, is but a necessary evil; in its worst state, an intolerable one: for when we suffer, or are exposed to the same miseries by a government, which we might expect in a country without government, our calamity is heightened by reflecting that we furnish the means by which we suffer. Government, like dress, is the badge of lost innocence; the palaces of kings are built on the ruins of the bowers of paradise. For were the impulses of conscience clear, uniform, and irresistibly obeyed, man would need no other lawgiver; but that not being the case, he finds it necessary to surrender up a part of his property to furnish means for the protection of the rest; and this he is induced to do by the same prudence which in every other case advises him, out of two evils to choose the least.<br>Wherefore, security being the true design and end of government, it unanswerably follows that whatever form thereof appears most likely to ensure it to us, with the least expense and greatest benefit, is preferable to all others.",
+    "question": "Which of the following statements represents a claim rather than a piece of evidence?",
+    "options": [
+      { "text": "“Government, even in its best state, is but a necessary evil.”" },
+      { "text": "“Man finds it necessary to surrender up a part of his property to furnish means for the protection of the rest.”" },
+      { "text": "“Government, like dress, is the badge of lost innocence.”" },
+      { "text": "“The palaces of kings are built on the ruins of the bowers of paradise.”" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "button_text": "👉 Click here to read 👈",
+    "title": "An Excerpt From “Common Sense” by Thomas Paine",
+    "story": "Society is produced by our wants, and government by our wickedness; the former promotes our happiness positively by uniting our affections, the latter negatively by restraining our vices. The one encourages intercourse, the other creates distinctions. The first is a patron, the last a punisher.<br>Society in every state is a blessing, but government, even in its best state, is but a necessary evil; in its worst state, an intolerable one: for when we suffer, or are exposed to the same miseries by a government, which we might expect in a country without government, our calamity is heightened by reflecting that we furnish the means by which we suffer. Government, like dress, is the badge of lost innocence; the palaces of kings are built on the ruins of the bowers of paradise. For were the impulses of conscience clear, uniform, and irresistibly obeyed, man would need no other lawgiver; but that not being the case, he finds it necessary to surrender up a part of his property to furnish means for the protection of the rest; and this he is induced to do by the same prudence which in every other case advises him, out of two evils to choose the least.<br>Wherefore, security being the true design and end of government, it unanswerably follows that whatever form thereof appears most likely to ensure it to us, with the least expense and greatest benefit, is preferable to all others.",
+    "question": "Which conclusion can be drawn from Paine’s reasoning in this passage?",
+    "options": [
+      { "text": "A government’s purpose is to increase social divisions." },
+      { "text": "The best government is one that provides maximum security with minimal cost." },
+      { "text": "The true role of society is to restrain human vices." },
+      { "text": "Humans can live peacefully without any form of government." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "button_text": "👉 Click here to read 👈",
+    "title": "An Excerpt From “Common Sense” by Thomas Paine",
+    "story": "Society is produced by our wants, and government by our wickedness; the former promotes our happiness positively by uniting our affections, the latter negatively by restraining our vices. The one encourages intercourse, the other creates distinctions. The first is a patron, the last a punisher.<br>Society in every state is a blessing, but government, even in its best state, is but a necessary evil; in its worst state, an intolerable one: for when we suffer, or are exposed to the same miseries by a government, which we might expect in a country without government, our calamity is heightened by reflecting that we furnish the means by which we suffer. Government, like dress, is the badge of lost innocence; the palaces of kings are built on the ruins of the bowers of paradise. For were the impulses of conscience clear, uniform, and irresistibly obeyed, man would need no other lawgiver; but that not being the case, he finds it necessary to surrender up a part of his property to furnish means for the protection of the rest; and this he is induced to do by the same prudence which in every other case advises him, out of two evils to choose the least.<br>Wherefore, security being the true design and end of government, it unanswerably follows that whatever form thereof appears most likely to ensure it to us, with the least expense and greatest benefit, is preferable to all others.",
+    "question": "Which sentence from the passage provides direct reasoning or evidence in support of Paine’s claim that government is a “necessary evil”?",
+    "options": [
+      { "text": "“Society is produced by our wants, and government by our wickedness; the former promotes our happiness positively by uniting our affections, the latter negatively by restraining our vices.”" },
+      { "text": "“For were the impulses of conscience clear, uniform, and irresistibly obeyed, man would need no other lawgiver; but that not being the case, he finds it necessary to surrender up a part of his property to furnish means for the protection of the rest…”" },
+      { "text": "“Government, like dress, is the badge of lost innocence.”" },
+      { "text": "“The palaces of kings are built on the ruins of the bowers of paradise.”" }
+    ],
+    "answer": 1
+  }
+]
+
+
+    },
+    {
+      "heading": "Identify and Correct Errors in Text",
+      "questions": [
+  {
+    "questionNo": 17,
+    "question": "Choose the correct word to complete the sentence:<br> It’s important to check whether _______ assignments have been submitted on time.",
+    "options": [
+      { "text": "there" },
+      { "text": "they’re" },
+      { "text": "their" },
+      { "text": "theirs" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Identify the error in the sentence below:<br> The committee have decided to postpone the meeting until next week.",
+    "options": [
+      { "text": "“Committee” should be plural" },
+      { "text": "“Have” should be “has” because “committee” is singular" },
+      { "text": "“Postpone” should be “postponed”" },
+      { "text": "“Until” should be “to”" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Select the sentence that contains a verb form error.",
+    "options": [
+      { "text": "She has wrote several essays this term." },
+      { "text": "He is studying for his final exams." },
+      { "text": "They had already left when we arrived." },
+      { "text": "I will call you after the meeting ends." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Read the sentence and choose the option that explains the error:<br> Each of the participants expressed their opinions during the discussion.",
+    "options": [
+      { "text": "“Each” is plural, so “their” is correct." },
+      { "text": "“Their” should be “his or her” to match the singular subject “Each.”" },
+      { "text": "“Participants” should be “participant.”" },
+      { "text": "“Expressed” should be “express.”" }
+    ],
+    "answer": 1
+  }
+]
+
+    },
+    {
+      "heading": "Rhetorical Strategies",
+      "questions": [
+  {
+    "questionNo": 21,
+    "question": "Which rhetorical appeal is primarily used to strengthen the author’s position in the passage below?<br> “Imagine your child gasping for breath, frightened and alone, as pollution chokes the very air we take for granted. We owe it to the next generation to protect their future—a future that grows cloudier with each toxic emission left unchecked.”",
+    "options": [
+      { "text": "Ethos" },
+      { "text": "Logos" },
+      { "text": "Pathos" },
+      { "text": "Analogy" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 22,
+    "question": "Which technique is used to bolster the argument and build the speaker’s credibility?<br> “According to a report published by the World Health Organization, countries that implemented universal healthcare witnessed a 15% drop in preventable deaths within five years.”",
+    "options": [
+      { "text": "Anecdotal evidence" },
+      { "text": "Allusion" },
+      { "text": "Statistical data (logos) and ethos" },
+      { "text": "Loaded language" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 23,
+    "question": "Which rhetorical technique primarily gives the following passage its persuasive force?<br> “Is it fair that the wealthy pay a smaller percentage of their income in taxes than working-class families? Is it right that millions of children go hungry while corporations grow ever richer? We must ask ourselves: do we support a society that values profits over people?”",
+    "options": [
+      { "text": "Rhetorical questioning to provoke critical thought" },
+      { "text": "Statistical analysis to prove a point" },
+      { "text": "Ethos achieved through self-reference" },
+      { "text": "Direct commands to the audience" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 24,
+    "question": "Which organisational and rhetorical strategy effectively emphasises societal change in this passage?<br> “Fifty years ago, few questioned the dangers of smoking. Today, after decades of research and advocacy, most public spaces are smoke-free, lung cancer rates are dropping, and tobacco advertising is strictly regulated. Progress is possible—if we choose to fight for it.”",
+    "options": [
+      { "text": "Chronological sequence and exemplification, culminating in a call to action (pathos)" },
+      { "text": "Circular reasoning supported by analogy" },
+      { "text": "Sarcastic tone to ridicule opponents" },
+      { "text": "Loaded language presenting one-sided views" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 25,
+    "question": "In the following excerpt, which combination of rhetorical appeals most strongly influences the reader?<br> “Our community faces record unemployment. Yet, even as neighbours lose their jobs, city leaders refuse to invest in retraining programs. If our leaders truly understood our struggles, would they remain silent?”",
+    "options": [
+      { "text": "Logos and ethos—factual logic and authority" },
+      { "text": "Pathos and ethos—emotional appeal and questioning the competence of authority" },
+      { "text": "Anecdote and metaphor" },
+      { "text": "Humour and irony" }
+    ],
+    "answer": 1
+  }
+]
+
+    },
+    {
+      "heading": "Creative Writing",
+      "questions": [
+        {
+          "questionNo": 1,
+          "button_text": "👉 Writing Activity 👈",
+          "title":"Writing",
+          "question": "Write a short story that showcases the following (word limit - 400 words maximum):<br>First, choose any ONE of the following as the premise of your story:<br><b>Option A:</b> During a family camping trip, a child discovers strange glowing footprints leading into the nearby forest.<br><b>Option B:</b> A young student finds an old diary in the school library that tells stories of secret treasure hidden somewhere on campus.<br><b>Option C:</b> A student builds a small robot to help with homework, but the robot gains sentience.<br>Then start writing. <br><b>Remember:</b><ul><li>Your story MUST include all PLOT elements in clear sequence.</li><li>Your protagonist must be a dynamic character who changes through the story:</li></ul>"
+         
+        }
+      ]
+    },
+    {
+      "heading": "Article Writing",
+      "questions": [
+        {
+          "questionNo": 1,
+          "button_text": "👉 Writing Activity 👈",
+          "title":"Writing",
+          "question": "You have been working for your school newspaper. Today, you have interviewed the Science Olympiad topper. <br>Now, you have to write an article about the Olympiad topper, “informing” your audience regarding:<ul><li>Who the student is</li><li>How did he prepare</li><li>What are the things you learned about him, etc?</li></ul> You should effectively utilise Ethos, Pathos, and Logos in your article.<br>Here are some facts related to the Science Olympiad and the student that you can use in the article:<ol><li>Who the topper is: Aarav Sharma, 9th-grade student at your school</li><li>Received the highest score at the National Science Olympiad this year</li><li>Known for his curiosity and passion for science among peers and teachers</li><li>Started preparation six months before the Olympiad</li><li>Followed a structured study schedule covering physics, chemistry, biology, and math</li><li>Took advice from his science teachers and senior students who had appeared earlier</li><li>Aarav shared that consistent practice and time management were key to his success</li><li>He highlighted the importance of understanding concepts rather than rote learning</li><li>Aarav encouraged students to stay curious about science and relate it to everyday life</li></ol>Write an article, using:<ol><li>A suitable title</li><li>A byline</li><li>Introduction paragraph<ol type='a'><li>Use a catchy hook</li><li>Make sure to answer questions like what, where, who, why, etc.</li></ol></li><li>Make sure the main body consists of two different paragraphs.<ol type='a'><li>Ensure that you follow the inverted pyramid</li><li>Organise ideas clearly</li></ol></li><li>Finally, conclude the article properly.</li></ol><b>Word Limit:</b><ul><li>Introduction - 50-60 words</li><li>Body paragraph 1 - 100-120 words</li><li>Body paragraph 2 - 100-120 words</li><li>Conclusion - 60-70 words</li></ul>"
+         
+        }
+      ]
+    }
+  ]
+}
